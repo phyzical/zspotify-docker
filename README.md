@@ -151,3 +151,7 @@ Please refer to [CHANGELOG](CHANGELOG.md)
 ### Common Errors
 
 Please refer to [COMMON_ERRORS](COMMON_ERRORS.md)
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
